@@ -4,7 +4,7 @@
 
 - **Public source repository:** https://github.com/kundupranab17-svg/studywise-ignite
 - **Live app:** https://kundupranab17-svg.github.io/studywise-ignite/
-- **Explanation video:** https://drive.google.com/file/d/1uI7GkV4W0rZYbVEO0uh_SOwASRLb7lZ-/view?usp=drivesdk — 2:28, 1080p, with creator-supplied ElevenLabs narration and captions. Verified “Anyone with the link” / Viewer; the file opens without authentication. Google Drive’s streaming preview was still processing at the last check.
+- **Explanation video:** https://drive.google.com/file/d/1uI7GkV4W0rZYbVEO0uh_SOwASRLb7lZ-/view?usp=drivesdk — 2:28, 1080p, with creator-supplied ElevenLabs narration and captions. Verified “Anyone with the link” / Viewer; the file opens without authentication. The video preview played successfully while signed out in Chrome Incognito.
 
 ## App description to paste into the form
 
@@ -45,10 +45,10 @@ Local calculation/syntax checks and reproduction commands are recorded in [TESTI
 - [x] The remaining-hours alert changes when a session or goal changes.
 - [x] Demonstration uses only sample/fictional data and no secrets.
 - [x] Video lasts no more than 3 minutes and shows all six features.
-- [x] Video link grants public Viewer access; an unauthenticated HTTP read opened the named video page. Complete the final Incognito playback check before submission.
+- [x] Video link grants Anyone with the link / Viewer access and played in Chrome Incognito without login.
 - [ ] Repo link, live link, video link, and complete tools disclosure are entered in the submission form.
 - [ ] Hosting remains enabled through 27 December 2026.
 
 ## Portal preparation
 
-The signed-in BUILD - Education submission form has all three links entered and is on Review & submit. The final declaration remains unchecked and the project has not been submitted. No problem-statement selection was changed.
+The signed-in BUILD - Education submission form has all three links entered and is on Review & submit. The three links were individually checked in Chrome Incognito; the Google Drive player reached playback and displayed the 2:28 duration. The review declaration is checked, and the project is awaiting final submission confirmation. No problem-statement selection was changed.

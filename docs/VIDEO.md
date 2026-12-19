@@ -1,6 +1,6 @@
 # Completed demonstration video
 
-[Open the Google Drive video](https://drive.google.com/file/d/1uI7GkV4W0rZYbVEO0uh_SOwASRLb7lZ-/view?usp=drivesdk). Sharing was verified as Anyone with the link / Viewer. The named file also opened through an unauthenticated HTTP request; streaming preview processing was still in progress at the last browser check.
+[Open the Google Drive video](https://drive.google.com/file/d/1uI7GkV4W0rZYbVEO0uh_SOwASRLb7lZ-/view?usp=drivesdk). Sharing was verified as Anyone with the link / Viewer. The named file opened through an unauthenticated HTTP request and subsequently played in Chrome Incognito without login. The player displayed the 2:28 duration.
 
 - Duration: **2 minutes 28 seconds** (148 seconds), below the 3-minute limit.
 - Resolution: **1920 × 1080**, 30 frames per second.
@@ -26,6 +26,6 @@
 
 ## Verification
 
-The master file’s duration, codecs, resolution and audio stream were checked with ffprobe. Rendered frames were inspected at feature milestones and with Video Understanding. The narration transcript was checked against the supplied script; no direct audio-listening review was available to the editor. Audio level and true peak were measured with FFmpeg. This review does not replace the creator’s final watch-through before submission.
+The master file’s duration, codecs, resolution and audio stream were checked with ffprobe. Rendered frames were inspected at feature milestones and with Video Understanding. The narration transcript was checked against the supplied script; no direct audio-listening review was available to the editor. Audio level and true peak were measured with FFmpeg (approximately −16.12 LUFS integrated, −1.02 dBTP after AAC encoding). Chrome Incognito playback was also verified without signing in. This review does not replace the creator’s final watch-through before submission.
 
 All video-production tools are disclosed in the main README. The pinned transcription environment and its transitive packages are listed in [video-transcription-requirements.txt](video-transcription-requirements.txt).
