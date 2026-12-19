@@ -2,7 +2,7 @@
 
 **Make room for progress.** A responsive personal study planner built for the UpGrad School Ignite Buildathon. Studywise turns short daily logs into a clear picture of study time, confidence, neglected subjects, and progress towards a weekly goal.
 
-**[Open the live app](https://kundupranab17-svg.github.io/studywise-ignite/)** · **[Public source repository](https://github.com/kundupranab17-svg/studywise-ignite)**
+**[Open the live app](https://kundupranab17-svg.github.io/studywise-ignite/)** · **[Public source repository](https://github.com/kundupranab17-svg/studywise-ignite)** · **[Watch the 2:28 demo](https://drive.google.com/file/d/1uI7GkV4W0rZYbVEO0uh_SOwASRLb7lZ-/view?usp=drivesdk)**
 
 No account, backend, API key, subscription, or internet connection is required to use the app after its files have loaded. All study data stays in the browser’s `localStorage`.
 
@@ -66,7 +66,7 @@ Additional features: tracked subject management, daily activity indicators, filt
 4. Open **Session history**. Search for the topic, combine a subject and date range, then edit or delete the new session.
 5. Refresh to demonstrate persistence. The sample banner offers a confirmed reset back to an empty workspace; it explicitly warns that any sessions added while in sample mode are also removed.
 
-See [the timed demo script](docs/DEMO-SCRIPT.md) and [submission instructions](docs/SUBMISSION.md).
+The completed demo is an edited walkthrough of captured working-app states, with creator-supplied ElevenLabs narration, captions and explanatory cards. Its length is **2 minutes 28 seconds**, at 1920 × 1080 and 30 fps. See [the video production notes](docs/VIDEO.md), [the timed demo script](docs/DEMO-SCRIPT.md), and [submission instructions](docs/SUBMISSION.md).
 
 ## Storage, privacy, and practical limits
 
@@ -110,7 +110,14 @@ docs/workflows/         Optional CI and static deployment workflow templates
 | `@playwright/test` 1.58.2 | Development-only automated browser tests and screenshots. Includes Playwright and Playwright Core as transitive development dependencies. |
 | Chrome for Testing / Chromium | Desktop browser checks and emulated phone viewport/touch checks. Phone emulation is not a physical iPhone test. |
 | Prettier 3.7.4 | Development-only formatting of HTML, CSS and workflow templates. |
-| Python 3 | One-time local text-file helper during development; not required to run the app. |
+| Python 3 | Development helpers and demo-video production; not required to run the app. |
+| ElevenLabs | User-provided synthetic English narration for the 2:28 demonstration video (Alex Wright — Clear and Cheerful voice). |
+| FFmpeg 9.0.2 / ffprobe | Video composition, H.264/AAC encoding, burned-in captions, duration checks and audio-level normalization. |
+| Pillow 13.0.0 | Composition of video frames from captured app states and explanatory title cards. |
+| faster-whisper 1.2.1 / Whisper base.en | Local speech transcription used to time captions. Model downloaded from Systran’s faster-whisper-base.en repository. Transitive package versions are listed in [video-transcription-requirements.txt](docs/video-transcription-requirements.txt). |
+| Codex Computer Use | Captured actual app states for the edited walkthrough and managed sharing in the browser. |
+| ChatGPT Video Understanding | Sampled the rendered video’s frames for review. |
+| Google Drive connector | Upload and metadata verification for the demo video. |
 | zsh / terminal | Local development commands. |
 | Git and GitHub CLI (`gh`) | Version control and repository/deployment setup. |
 | GitHub Pages | Static hosting from the `gh-pages` branch. |

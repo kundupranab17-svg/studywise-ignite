@@ -4,7 +4,7 @@
 
 - **Public source repository:** https://github.com/kundupranab17-svg/studywise-ignite
 - **Live app:** https://kundupranab17-svg.github.io/studywise-ignite/
-- **Explanation video:** not yet recorded or uploaded. Use [DEMO-SCRIPT.md](DEMO-SCRIPT.md).
+- **Explanation video:** https://drive.google.com/file/d/1uI7GkV4W0rZYbVEO0uh_SOwASRLb7lZ-/view?usp=drivesdk — 2:28, 1080p, with creator-supplied ElevenLabs narration and captions. Verified “Anyone with the link” / Viewer; the file opens without authentication. Google Drive’s streaming preview was still processing at the last check.
 
 ## App description to paste into the form
 
@@ -12,7 +12,7 @@ Studywise is a responsive browser-based study planner that helps students turn d
 
 ## Tool disclosure to paste into the form
 
-OpenAI ChatGPT/Codex (AI-assisted design, code, debugging, tests and documentation, with terminal/file-editing tools); HTML5; CSS3; vanilla JavaScript ES modules; browser Web APIs/localStorage; system fonts; original SVG/CSS illustrations and charts; Node.js and its built-in test runner; npm; @playwright/test 1.58.2 (including Playwright and Playwright Core); Chrome for Testing/Chromium; Prettier 3.7.4 (HTML/CSS/template formatting); Python 3 (a one-time local text helper); zsh/terminal; Git; GitHub CLI; GitHub Pages (live branch hosting); GitHub Actions (optional workflow templates); actions/checkout@v4; actions/setup-node@v4; actions/configure-pages@v5; actions/upload-pages-artifact@v3; actions/deploy-pages@v4. No external AI API, app builder, backend, runtime package, or paid service is required.
+OpenAI ChatGPT/Codex (AI-assisted design, code, debugging, tests and documentation, with terminal/file-editing tools); HTML5; CSS3; vanilla JavaScript ES modules; browser Web APIs/localStorage; system fonts; original SVG/CSS illustrations and charts; Node.js and its built-in test runner; npm; @playwright/test 1.58.2 (including Playwright and Playwright Core); Chrome for Testing/Chromium; Prettier 3.7.4 (HTML/CSS/template formatting); Python 3 (a one-time local text helper); zsh/terminal; Git; GitHub CLI; GitHub Pages (live branch hosting); GitHub Actions (optional workflow templates); actions/checkout@v4; actions/setup-node@v4; actions/configure-pages@v5; actions/upload-pages-artifact@v3; actions/deploy-pages@v4. Video production additionally used creator-provided ElevenLabs narration (Alex Wright — Clear and Cheerful), FFmpeg 9.0.2/ffprobe, Pillow 13.0.0, faster-whisper 1.2.1 with the Whisper base.en model (Systran faster-whisper-base.en) for caption timing, Codex Computer Use for app-state capture and sharing, ChatGPT Video Understanding for frame review, and the Google Drive connector for upload/readback. The transcription environment dependency inventory is in docs/video-transcription-requirements.txt. No external AI API, app builder, backend, runtime package, or paid service is required to run the app.
 
 ## GitHub Pages setup
 
@@ -44,7 +44,11 @@ Local calculation/syntax checks and reproduction commands are recorded in [TESTI
 - [x] A new Science session removes its overdue reminder; deleting it restores the reminder.
 - [x] The remaining-hours alert changes when a session or goal changes.
 - [x] Demonstration uses only sample/fictional data and no secrets.
-- [ ] Video lasts no more than 3 minutes and shows all six features.
-- [ ] Video link is accessible to anyone with the link; test it signed out.
+- [x] Video lasts no more than 3 minutes and shows all six features.
+- [x] Video link grants public Viewer access; an unauthenticated HTTP read opened the named video page. Complete the final Incognito playback check before submission.
 - [ ] Repo link, live link, video link, and complete tools disclosure are entered in the submission form.
 - [ ] Hosting remains enabled through 27 December 2026.
+
+## Portal preparation
+
+The signed-in BUILD - Education submission form has all three links entered and is on Review & submit. The final declaration remains unchecked and the project has not been submitted. No problem-statement selection was changed.

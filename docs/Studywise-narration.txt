@@ -1,0 +1,77 @@
+Hi, I'm Pranab, and this is Studywise, my project for the upGrad School Ignite Buildathon.
+
+Students often study without knowing where their time goes,
+
+which subjects they neglect, or what needs more revision.
+
+Studywise turns daily study logs into clear feedback and useful reminders.
+
+It works on laptops and phones without an account.
+
+Everything is saved in the browser.
+
+The sessions shown in this demonstration are fictional.
+
+The dashboard shows study time over the last seven days,
+
+a chart of time per subject, the subject with the lowest recorded confidence,
+
+and progress towards a weekly goal.
+
+Here, this week, means today and the previous six days.
+
+Let's set the goal to 13 hours.
+
+With six hours already logged, Studywise calculates that I'm seven hours short of my target.
+
+Now I'll add a Science session.
+
+Today's date, 60 minutes, and a confidence rating of four.
+
+I can also enter an optional topic.
+
+The form rejects missing required fields,
+
+negative minutes, and impossible or future dates.
+
+Before this entry, Science had not been studied for three days.
+
+After saving, the total becomes seven hours,
+
+the chart and progress update, and the overdue Science reminder disappears.
+
+Session history lists every saved entry, newest first.
+
+Refreshing the browser keeps the records.
+
+I can combine a subject filter, a date range, and a topic search to find a particular session.
+
+I can also correct mistakes.
+
+Changing this session to 30 minutes updates the totals immediately.
+
+Deleting it asks for confirmation, recalculates the dashboard,
+
+and brings back the Science reminder.
+
+The app uses HTML, CSS, and JavaScript with localStorage for persistence.
+
+I used ChatGPT and Codex to help build it and Playwright for browser testing.
+
+The README discloses all tools used.
+
+One challenge was handling dates correctly.
+
+Calendar day calculations keep the seven-day window and revision reminders
+
+consistent across month boundaries and daylight saving changes.
+
+30 automated checks passed, including desktop and phone browser scenarios.
+
+Next, I would add an exam countdown and an optional focus timer.
+
+Studywise helps students see their effort,
+
+notice neglected subjects, and make steady progress.
+
+Thank you.

@@ -1,6 +1,6 @@
 # Studywise: a 2 minute 50 second demo
 
-Speak naturally. Replace **[your name]** with your own introduction. Use only fictional sessions. Record the browser with any screen recorder you choose; review the full recording and keep it under 3 minutes. This is a script, not a completed or uploaded video.
+Speak naturally. Replace **[your name]** with your own introduction. Use only fictional sessions. Record the browser with any screen recorder you choose; review the full recording and keep it under 3 minutes. This is the original recording guide. The completed 2:28 video and actual narration transcript are linked in SUBMISSION.md and VIDEO.md.
 
 Before recording, open a clean Studywise workspace, load sample data, and set the goal to **13 hours**. Keep the dashboard visible. The sample workspace has 6 hours of study in the last 7 days and an overdue Science reminder.
 

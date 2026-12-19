@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:06,620
+Hi, I'm Pranab, and this is Studywise, my project for the upGrad School Ignite Buildathon.
+
+2
+00:00:07,160 --> 00:00:10,520
+Students often study without knowing where their time goes,
+
+3
+00:00:10,680 --> 00:00:13,840
+which subjects they neglect, or what needs more revision.
+
+4
+00:00:14,420 --> 00:00:19,120
+Studywise turns daily study logs into clear feedback and useful reminders.
+
+5
+00:00:19,660 --> 00:00:22,600
+It works on laptops and phones without an account.
+
+6
+00:00:22,980 --> 00:00:24,660
+Everything is saved in the browser.
+
+7
+00:00:25,240 --> 00:00:27,760
+The sessions shown in this demonstration are fictional.
+
+8
+00:00:28,230 --> 00:00:31,700
+The dashboard shows study time over the last seven days,
+
+9
+00:00:32,040 --> 00:00:36,280
+a chart of time per subject, the subject with the lowest recorded confidence,
+
+10
+00:00:36,640 --> 00:00:38,840
+and progress towards a weekly goal.
+
+11
+00:00:39,220 --> 00:00:42,920
+Here, this week, means today and the previous six days.
+
+12
+00:00:43,360 --> 00:00:45,420
+Let's set the goal to 13 hours.
+
+13
+00:00:45,840 --> 00:00:51,280
+With six hours already logged, Studywise calculates that I'm seven hours short of my target.
+
+14
+00:00:51,780 --> 00:00:53,280
+Now I'll add a Science session.
+
+15
+00:00:53,360 --> 00:00:57,840
+Today's date, 60 minutes, and a confidence rating of four.
+
+16
+00:00:58,240 --> 00:01:00,360
+I can also enter an optional topic.
+
+17
+00:01:00,720 --> 00:01:03,200
+The form rejects missing required fields,
+
+18
+00:01:03,420 --> 00:01:06,460
+negative minutes, and impossible or future dates.
+
+19
+00:01:06,920 --> 00:01:10,620
+Before this entry, Science had not been studied for three days.
+
+20
+00:01:11,060 --> 00:01:13,940
+After saving, the total becomes seven hours,
+
+21
+00:01:14,140 --> 00:01:18,300
+the chart and progress update, and the overdue Science reminder disappears.
+
+22
+00:01:19,120 --> 00:01:22,680
+Session history lists every saved entry, newest first.
+
+23
+00:01:23,020 --> 00:01:25,180
+Refreshing the browser keeps the records.
+
+24
+00:01:25,840 --> 00:01:31,460
+I can combine a subject filter, a date range, and a topic search to find a particular session.
+
+25
+00:01:31,880 --> 00:01:33,400
+I can also correct mistakes.
+
+26
+00:01:34,020 --> 00:01:37,840
+Changing this session to 30 minutes updates the totals immediately.
+
+27
+00:01:38,320 --> 00:01:41,880
+Deleting it asks for confirmation, recalculates the dashboard,
+
+28
+00:01:42,180 --> 00:01:43,920
+and brings back the Science reminder.
+
+29
+00:01:44,600 --> 00:01:50,100
+The app uses HTML, CSS, and JavaScript with localStorage for persistence.
+
+30
+00:01:50,540 --> 00:01:56,000
+I used ChatGPT and Codex to help build it and Playwright for browser testing.
+
+31
+00:01:56,380 --> 00:01:58,800
+The README discloses all tools used.
+
+32
+00:01:59,400 --> 00:02:01,660
+One challenge was handling dates correctly.
+
+33
+00:02:02,140 --> 00:02:06,080
+Calendar day calculations keep the seven-day window and revision reminders
+
+34
+00:02:06,160 --> 00:02:10,320
+consistent across month boundaries and daylight saving changes.
+
+35
+00:02:10,680 --> 00:02:15,520
+30 automated checks passed, including desktop and phone browser scenarios.
+
+36
+00:02:15,940 --> 00:02:20,060
+Next, I would add an exam countdown and an optional focus timer.
+
+37
+00:02:20,540 --> 00:02:23,000
+Studywise helps students see their effort,
+
+38
+00:02:23,140 --> 00:02:26,360
+notice neglected subjects, and make steady progress.
+
+39
+00:02:26,960 --> 00:02:27,560
+Thank you.
