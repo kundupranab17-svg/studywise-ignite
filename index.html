@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#243d35" />
+    <meta
+      name="description"
+      content="Make room for progress. Log study sessions, find subjects that need attention, and reach your weekly goal. Private, free, and saved in your browser."
+    />
+    <title>Studywise — Your learning, in focus</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="storage-warning" class="storage-warning" role="alert" hidden></div>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Sidebar">
+        <a class="brand" href="#overview" aria-label="Studywise home"
+          ><span class="brand-icon" data-icon="book"></span
+          ><span>studywise<span class="brand-dot">.</span></span></a
+        >
+        <div class="sidebar-label">YOUR WORKSPACE</div>
+        <nav class="navigation" aria-label="Main navigation">
+          <a href="#overview" data-page="overview"
+            ><span data-icon="grid"></span><span>Overview</span></a
+          >
+          <a href="#history" data-page="history"
+            ><span data-icon="history"></span><span>Session history</span
+            ><span id="nav-count" class="nav-count">0</span></a
+          >
+          <a href="#subjects" data-page="subjects"
+            ><span data-icon="layers"></span><span>My subjects</span></a
+          >
+        </nav>
+        <div class="sidebar-note">
+          <span class="tiny-spark">✧</span>
+          <h2>A little, every day.</h2>
+          <p>Small moments of focus add up to something great.</p>
+          <div class="plant-art" aria-hidden="true">
+            <svg viewBox="0 0 180 105" fill="none">
+              <path
+                d="M90 94V40M90 75L61 49M90 62L119 30"
+                stroke="#a8c3a4"
+                stroke-width="2"
+              />
+              <ellipse
+                cx="57"
+                cy="43"
+                rx="13"
+                ry="23"
+                transform="rotate(-42 57 43)"
+                fill="#a8c3a4"
+              />
+              <ellipse
+                cx="119"
+                cy="27"
+                rx="13"
+                ry="25"
+                transform="rotate(41 119 27)"
+                fill="#c6d3ae"
+              />
+              <ellipse cx="91" cy="26" rx="11" ry="23" fill="#83a68f" />
+              <path d="M66 81H114L105 104H75L66 81Z" fill="#ddd7bb" />
+              <path d="M22 104H157" stroke="#638372" stroke-width="1.5" />
+            </svg>
+          </div>
+        </div>
+        <div class="sidebar-bottom">
+          <span data-icon="shield"></span
+          ><span
+            >Just you and your progress.<small
+              >Saved on this browser · No account</small
+            ></span
+          >
+        </div>
+      </aside>
+
+      <main id="main" tabindex="-1">
+        <header class="topbar">
+          <span class="breadcrumb"
+            >My workspace <span>/</span>
+            <strong id="page-breadcrumb">Overview</strong></span
+          >
+          <div class="topbar-right">
+            <span id="today-label" class="date-label"></span
+            ><span class="workspace-avatar" aria-label="Personal workspace"
+              >S</span
+            >
+          </div>
+        </header>
+        <div class="page-wrap">
+          <section class="page-heading">
+            <div>
+              <p class="eyebrow">YOUR LEARNING, IN FOCUS</p>
+              <h1 id="page-title">Make room for progress<span>.</span></h1>
+              <p id="page-subtitle" class="subtitle">
+                A clearer picture of your time. A little closer to your goals.
+              </p>
+            </div>
+            <button class="button primary" id="add-session">
+              <span data-icon="plus"></span>Log a session
+            </button>
+          </section>
+          <div id="demo-banner" class="demo-banner">
+            <div>
+              <span data-icon="sparkles"></span><span id="demo-message"></span>
+            </div>
+            <button class="text-button" id="demo-button">
+              Try sample data <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <div id="overview-page" class="page">
+            <div class="period-label">
+              <span class="status-dot"></span>YOUR LAST 7 DAYS
+              <span id="week-range"></span>
+            </div>
+            <section class="stats-grid" aria-label="Study statistics">
+              <article class="stat-card">
+                <div class="stat-label">
+                  Time well spent<span
+                    class="stat-icon lilac"
+                    data-icon="clock"
+                  ></span>
+                </div>
+                <div class="stat-value" id="total-time">0h</div>
+                <p id="total-caption">Your study time in the last 7 days</p>
+              </article>
+              <article class="stat-card">
+                <div class="stat-label">
+                  Study sessions<span
+                    class="stat-icon green"
+                    data-icon="book"
+                  ></span>
+                </div>
+                <div class="stat-value" id="session-count">
+                  0<span>sessions</span>
+                </div>
+                <p id="sessions-caption">Every session is a step forward</p>
+              </article>
+              <article class="stat-card">
+                <div class="stat-label">
+                  Needs a little care<span
+                    class="stat-icon peach"
+                    data-icon="sprout"
+                  ></span>
+                </div>
+                <div class="stat-value subject-value" id="weakest-subject">
+                  A fresh start
+                </div>
+                <p id="weakest-caption">Log confidence to find your focus</p>
+              </article>
+              <article class="stat-card">
+                <div class="stat-label">
+                  Days you showed up<span
+                    class="stat-icon blue"
+                    data-icon="calendar"
+                  ></span>
+                </div>
+                <div class="stat-value" id="active-days">
+                  0<span>/ 7 days</span>
+                </div>
+                <div
+                  id="day-dots"
+                  class="day-dots"
+                  aria-label="Study days"
+                ></div>
+              </article>
+            </section>
+
+            <div class="dashboard-grid">
+              <section class="panel chart-panel">
+                <div class="panel-heading">
+                  <div>
+                    <h2>Where your time goes</h2>
+                    <p>A little balance goes a long way.</p>
+                  </div>
+                  <span class="small-chip">Last 7 days</span>
+                </div>
+                <div id="subject-chart" class="subject-chart"></div>
+                <div class="chart-footer">
+                  <span class="muted-dot"></span>Time studied per subject
+                  <span id="chart-total"></span>
+                </div>
+              </section>
+              <section class="panel goal-panel">
+                <div class="panel-heading">
+                  <div>
+                    <h2>Your weekly intention</h2>
+                    <p>One session closer.</p>
+                  </div>
+                  <button
+                    id="edit-goal"
+                    class="icon-button"
+                    aria-label="Edit weekly goal"
+                  >
+                    <span data-icon="edit"></span>
+                  </button>
+                </div>
+                <div class="goal-ring" id="goal-ring">
+                  <div>
+                    <strong id="goal-percent">0%</strong
+                    ><span>of your goal</span>
+                  </div>
+                </div>
+                <div class="goal-numbers">
+                  <strong id="goal-current">0h</strong
+                  ><span>of <b id="goal-target">10h</b></span>
+                </div>
+                <div
+                  class="progress-track"
+                  id="goal-progress"
+                  role="progressbar"
+                  aria-label="Weekly study goal"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                >
+                  <div id="goal-fill"></div>
+                </div>
+                <p id="goal-caption" class="goal-caption"></p>
+                <span class="goal-footnote"
+                  >Rolling 7 days, including today</span
+                >
+              </section>
+            </div>
+
+            <section class="panel reminders-panel" id="reminders-section">
+              <div class="panel-heading">
+                <div>
+                  <h2>
+                    <span class="heading-icon" data-icon="sparkles"></span>A
+                    gentle nudge
+                  </h2>
+                  <p>Little reminders to keep you moving.</p>
+                </div>
+                <span class="small-chip">Updates with your logs</span>
+              </div>
+              <div id="alerts" class="alerts" aria-live="polite"></div>
+              <details id="more-reminders" class="more-reminders" hidden>
+                <summary id="more-reminders-label"></summary>
+                <div id="extra-alerts" class="extra-alerts"></div>
+              </details>
+            </section>
+            <section class="panel recent-panel">
+              <div class="panel-heading">
+                <div>
+                  <h2>Recent sessions</h2>
+                  <p>Your small wins, all in one place.</p>
+                </div>
+                <a class="text-button" href="#history"
+                  >View all sessions <span aria-hidden="true">→</span></a
+                >
+              </div>
+              <div id="recent-sessions"></div>
+            </section>
+          </div>
+
+          <div id="history-page" class="page" hidden>
+            <section class="panel history-panel">
+              <div class="panel-heading">
+                <div>
+                  <h2>Your study journal</h2>
+                  <p>All saved sessions, newest study date first.</p>
+                </div>
+                <button id="export-csv" class="button secondary small">
+                  <span data-icon="download"></span>Export CSV
+                </button>
+              </div>
+              <form id="filters" class="filters">
+                <label class="search-label"
+                  ><span>Search sessions</span
+                  ><input
+                    type="search"
+                    id="search"
+                    placeholder="Subject, topic or date…" /></label
+                ><label
+                  ><span>Subject</span
+                  ><select id="filter-subject">
+                    <option value="">All subjects</option>
+                  </select></label
+                ><label
+                  ><span>From</span
+                  ><input
+                    type="date"
+                    id="filter-from"
+                    min="1900-01-01" /></label
+                ><label
+                  ><span>To</span
+                  ><input type="date" id="filter-to" min="1900-01-01" /></label
+                ><button type="reset" class="text-button">Clear filters</button>
+              </form>
+              <p id="filter-error" class="field-error" role="alert"></p>
+              <div class="history-summary" id="history-summary"></div>
+              <div id="history-sessions"></div>
+              <p class="filter-note">
+                Filters apply to this journal. The dashboard always shows the
+                last 7 days.
+              </p>
+            </section>
+          </div>
+
+          <div id="subjects-page" class="page" hidden>
+            <section class="panel">
+              <div class="panel-heading">
+                <div>
+                  <h2>Make space for every subject</h2>
+                  <p>
+                    Tracked subjects get a reminder after 3 days without a
+                    session.
+                  </p>
+                </div>
+                <span class="small-chip" id="subject-count"></span>
+              </div>
+              <form id="subject-form" class="subject-form">
+                <label
+                  ><span>New subject</span
+                  ><input
+                    id="new-subject"
+                    placeholder="e.g. Geography"
+                    maxlength="40"
+                    required
+                    autocomplete="off" /></label
+                ><button class="button primary" type="submit">
+                  <span data-icon="plus"></span>Add subject
+                </button>
+              </form>
+              <p id="subject-error" class="field-error" role="alert"></p>
+              <div id="subject-cards" class="subject-cards"></div>
+              <p class="filter-note">
+                Untracking a subject stops its reminders. Its saved sessions
+                stay in your history and dashboard.
+              </p>
+            </section>
+          </div>
+
+          <footer class="page-footer">
+            <span>Made for steady progress. Built around you.</span
+            ><span class="footer-mark">studywise<span>.</span></span>
+          </footer>
+        </div>
+      </main>
+    </div>
+
+    <dialog id="session-dialog" aria-labelledby="session-dialog-title">
+      <form id="session-form" novalidate>
+        <div class="dialog-heading">
+          <div>
+            <p class="eyebrow">A SMALL STEP FORWARD</p>
+            <h2 id="session-dialog-title">Log a study session</h2>
+          </div>
+          <button
+            type="button"
+            class="icon-button close-dialog"
+            aria-label="Close session form"
+          >
+            <span data-icon="close"></span>
+          </button>
+        </div>
+        <p class="dialog-description">
+          Give your effort a little space in your journal.
+        </p>
+        <div class="form-grid">
+          <label
+            ><span>Date <span aria-hidden="true">*</span></span
+            ><input
+              id="session-date"
+              name="date"
+              type="date"
+              min="1900-01-01"
+              required
+              aria-describedby="error-date" /><span
+              class="field-error"
+              id="error-date"
+            ></span></label
+          ><label
+            ><span>Subject <span aria-hidden="true">*</span></span
+            ><select
+              id="session-subject"
+              name="subject"
+              required
+              aria-describedby="error-subject"
+            ></select
+            ><span class="field-error" id="error-subject"></span
+          ></label>
+        </div>
+        <label
+          ><span>What did you work on? <small>optional</small></span
+          ><input
+            id="session-topic"
+            name="topic"
+            maxlength="80"
+            placeholder="e.g. Algebra practice"
+            aria-describedby="error-topic" /><span
+            class="field-error"
+            id="error-topic"
+          ></span></label
+        ><label
+          ><span>Minutes studied <span aria-hidden="true">*</span></span
+          ><input
+            id="session-minutes"
+            name="minutes"
+            type="number"
+            min="1"
+            max="1440"
+            step="1"
+            placeholder="45"
+            required
+            inputmode="numeric"
+            aria-describedby="error-minutes" /><span
+            class="field-error"
+            id="error-minutes"
+          ></span
+        ></label>
+        <fieldset class="confidence-field">
+          <legend>
+            How confident do you feel? <span aria-hidden="true">*</span>
+          </legend>
+          <div class="confidence-options">
+            <label
+              ><input type="radio" name="confidence" value="1" required /><span
+                >1</span
+              ></label
+            ><label
+              ><input type="radio" name="confidence" value="2" required /><span
+                >2</span
+              ></label
+            ><label
+              ><input type="radio" name="confidence" value="3" required /><span
+                >3</span
+              ></label
+            ><label
+              ><input type="radio" name="confidence" value="4" required /><span
+                >4</span
+              ></label
+            ><label
+              ><input type="radio" name="confidence" value="5" required /><span
+                >5</span
+              ></label
+            >
+          </div>
+          <div class="confidence-labels">
+            <span>Needs revision</span><span>Feeling confident</span>
+          </div>
+          <span class="field-error" id="error-confidence"></span>
+        </fieldset>
+        <p id="session-save-error" class="field-error" role="alert"></p>
+        <div class="dialog-actions">
+          <button type="button" class="button secondary close-dialog">
+            Cancel</button
+          ><button type="submit" class="button primary" id="save-session">
+            Save session <span data-icon="arrow"></span>
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="goal-dialog" aria-labelledby="goal-dialog-title">
+      <form id="goal-form" novalidate>
+        <div class="dialog-heading">
+          <div>
+            <p class="eyebrow">PROGRESS AT YOUR PACE</p>
+            <h2 id="goal-dialog-title">Set your weekly goal</h2>
+          </div>
+          <button
+            type="button"
+            class="icon-button close-dialog"
+            aria-label="Close goal form"
+          >
+            <span data-icon="close"></span>
+          </button>
+        </div>
+        <p class="dialog-description">
+          Choose a realistic study intention for each rolling 7-day window.
+        </p>
+        <label
+          ><span>Study hours per week</span
+          ><input
+            id="goal-hours"
+            type="number"
+            min="0.25"
+            max="168"
+            step="0.25"
+            required
+            inputmode="decimal"
+            aria-describedby="goal-error goal-help"
+        /></label>
+        <p id="goal-help" class="input-help">
+          From 0.25 to 168 hours, in 15-minute steps.
+        </p>
+        <p id="goal-error" class="field-error" role="alert"></p>
+        <div class="dialog-actions">
+          <button type="button" class="button secondary close-dialog">
+            Cancel</button
+          ><button class="button primary" type="submit">Save goal</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+      <form id="confirm-form">
+        <div class="dialog-heading">
+          <h2 id="confirm-title"></h2>
+          <button
+            type="button"
+            class="icon-button close-dialog"
+            aria-label="Close confirmation"
+          >
+            <span data-icon="close"></span>
+          </button>
+        </div>
+        <p id="confirm-message" class="dialog-description"></p>
+        <p id="confirm-error" class="field-error" role="alert"></p>
+        <div class="dialog-actions">
+          <button type="button" class="button secondary close-dialog">
+            Cancel</button
+          ><button id="confirm-action" type="submit" class="button primary">
+            Continue
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <noscript
+      ><div class="noscript">
+        Please enable JavaScript to use Studywise. Your study data stays in this
+        browser.
+      </div></noscript
+    >
+  </body>
+</html>
