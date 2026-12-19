@@ -12,7 +12,7 @@ Studywise is a responsive browser-based study planner that helps students turn d
 
 ## Tool disclosure to paste into the form
 
-OpenAI ChatGPT/Codex (AI-assisted design, code, debugging, tests and documentation, with terminal/file-editing tools); HTML5; CSS3; vanilla JavaScript ES modules; browser Web APIs/localStorage; system fonts; original SVG/CSS illustrations and charts; Node.js and its built-in test runner; npm; @playwright/test 1.58.2 (including Playwright and Playwright Core); Chrome for Testing/Chromium; Prettier 3.7.4 (HTML/CSS/template formatting); Python 3 (a one-time local text helper); zsh/terminal; Git; GitHub CLI; GitHub Actions and GitHub Pages deployment workflow; actions/checkout@v4; actions/setup-node@v4; actions/configure-pages@v5; actions/upload-pages-artifact@v3; actions/deploy-pages@v4. No external AI API, app builder, backend, runtime package, or paid service is required.
+OpenAI ChatGPT/Codex (AI-assisted design, code, debugging, tests and documentation, with terminal/file-editing tools); HTML5; CSS3; vanilla JavaScript ES modules; browser Web APIs/localStorage; system fonts; original SVG/CSS illustrations and charts; Node.js and its built-in test runner; npm; @playwright/test 1.58.2 (including Playwright and Playwright Core); Chrome for Testing/Chromium; Prettier 3.7.4 (HTML/CSS/template formatting); Python 3 (a one-time local text helper); zsh/terminal; Git; GitHub CLI; GitHub Pages (live branch hosting); GitHub Actions (optional workflow templates); actions/checkout@v4; actions/setup-node@v4; actions/configure-pages@v5; actions/upload-pages-artifact@v3; actions/deploy-pages@v4. No external AI API, app builder, backend, runtime package, or paid service is required.
 
 ## GitHub Pages setup
 
@@ -25,17 +25,25 @@ The project uses standard **branch publishing**. Complete source is on `main`; t
 
 ## Live verification
 
-Live-link verification results will be recorded here after the first deployment finishes. Local automated checks are recorded in [TESTING.md](TESTING.md).
+Verified on 19 December 2026:
+
+- The public live URL returns HTTP 200 and GitHub reports the Pages deployment as built.
+- All **20 browser checks passed against the deployed URL**, in fresh private browser contexts with no signed-in account: 10 desktop and 10 phone-emulation scenarios.
+- The live app supports add, refresh persistence, editing/deletion, combined filters, goals, chart/progress and changing reminders.
+- Phone layout checks include widths down to 320 CSS pixels.
+- All website assets load without errors. The repository is public, and the homepage points to the live app.
+
+Local calculation/syntax checks and reproduction commands are recorded in [TESTING.md](TESTING.md).
 
 ## Final checklist
 
-- [ ] Repository is public and contains all app source, README, screenshots, and tool disclosure.
-- [ ] Live app opens in a signed-out/private window without password or login.
-- [ ] Small phone screen can use the app with no page-width overflow.
-- [ ] Add, refresh/reopen, edit, delete, search/filter, goal, chart and progress all work.
-- [ ] A new Science session removes its overdue reminder; deleting it restores the reminder.
-- [ ] The remaining-hours alert changes when a session or goal changes.
-- [ ] Demonstration uses only sample/fictional data and no secrets.
+- [x] Repository is public and contains all app source, README, screenshots, and tool disclosure.
+- [x] Live app opens in a signed-out/private window without password or login.
+- [x] Small phone screen can use the app with no page-width overflow.
+- [x] Add, refresh/reopen, edit, delete, search/filter, goal, chart and progress all work.
+- [x] A new Science session removes its overdue reminder; deleting it restores the reminder.
+- [x] The remaining-hours alert changes when a session or goal changes.
+- [x] Demonstration uses only sample/fictional data and no secrets.
 - [ ] Video lasts no more than 3 minutes and shows all six features.
 - [ ] Video link is accessible to anyone with the link; test it signed out.
 - [ ] Repo link, live link, video link, and complete tools disclosure are entered in the submission form.

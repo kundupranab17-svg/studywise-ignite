@@ -46,4 +46,10 @@ To exercise a deployed site, set `STUDYWISE_TEST_URL` to its complete app URL, i
 STUDYWISE_TEST_URL=https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/ npm run test:browser
 ```
 
-Deployment checks are recorded in the submission guide after the site is published.
+## Completed live checks
+
+On 19 December 2026, the same **20 browser scenarios passed against https://kundupranab17-svg.github.io/studywise-ignite/** using fresh, nonpersistent/private browser contexts, without login. GitHub reported the deployment as built, the public page returned HTTP 200, and the public repository was verified.
+
+The site publishes the static app files from `gh-pages`. Source, tests and documentation are on `main`. Live browser tests were run from the local test suite; the optional CI templates in `docs/workflows/` are not installed.
+
+The verification covers the working deployment at test time; it is not a guarantee of future platform uptime.
