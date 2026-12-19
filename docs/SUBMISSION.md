@@ -46,9 +46,9 @@ Local calculation/syntax checks and reproduction commands are recorded in [TESTI
 - [x] Demonstration uses only sample/fictional data and no secrets.
 - [x] Video lasts no more than 3 minutes and shows all six features.
 - [x] Video link grants Anyone with the link / Viewer access and played in Chrome Incognito without login.
-- [ ] Repo link, live link, video link, and complete tools disclosure are entered in the submission form.
+- [x] Repository, video and live-app links were submitted. Complete tool disclosure is in the public README; this portal did not provide a separate tools field.
 - [ ] Hosting remains enabled through 27 December 2026.
 
-## Portal preparation
+## Confirmed portal submission
 
-The signed-in BUILD - Education submission form has all three links entered and is on Review & submit. The three links were individually checked in Chrome Incognito; the Google Drive player reached playback and displayed the 2:28 duration. The review declaration is checked, and the project is awaiting final submission confirmation. No problem-statement selection was changed.
+Successfully submitted to BUILD - Education on **19 December 2026 at 9:18 pm IST**. The portal displayed **“Project submitted!”**, **“Assigned · Project submitted”**, and **“All 3 project links submitted · view only.”** The saved repository, Drive video, and live-app URLs match the links above. The problem statement and links are now locked. All three links were individually checked in Chrome Incognito, including signed-out video playback at the displayed 2:28 duration. No problem-statement selection was changed.
