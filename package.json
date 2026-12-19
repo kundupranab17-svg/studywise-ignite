@@ -1,0 +1,16 @@
+{
+  "name": "studywise",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A private, browser-based study planner for the Ignite Buildathon.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/model.test.mjs",
+    "test:browser": "playwright test",
+    "check": "node --check src/app.js && node --check src/model.js && node --check server.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2"
+  }
+}
